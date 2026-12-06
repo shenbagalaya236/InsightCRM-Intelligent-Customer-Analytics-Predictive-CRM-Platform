@@ -53,7 +53,7 @@ app.add_middleware(
 app.include_router(api_router, prefix="/api/v1")
 
 # Optionally serve built React frontend in unified deployment (e.g., Render single web service)
-FRONTEND_DIST = Path(__file__).resolve().parents[2].parent / "frontend" / "dist"
+FRONTEND_DIST = Path(__file__).resolve().parents[2] / "frontend" / "dist"
 if settings.SERVE_FRONTEND and FRONTEND_DIST.exists():
     assets_dir = FRONTEND_DIST / "assets"
     if assets_dir.exists():
